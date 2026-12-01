@@ -72,6 +72,13 @@ CLI commands:
 
 For local development, run `pip install -r requirements.txt` and then `python autodns.py`. The mapping file path is fixed at `/config/guid_mapping.json`.
 
+## Development
+
+Run `pre-commit install` once per clone to install the commit and push hooks.
+
+- Commit hooks run the same lint, format, and validation checks as CI.
+- Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+
 ## Contributing
 
 Issues and pull requests welcome. See the [contributing guidelines](https://github.com/baker-scripts/.github/blob/main/CONTRIBUTING.md). The default branch is `develop`.

@@ -8,9 +8,6 @@
     ":semanticCommits",
     ":enableVulnerabilityAlertsWithLabel(security)"
   ],
-  "schedule": [
-    "before 6am on sunday"
-  ],
   "timezone": "America/Chicago",
   "prHourlyLimit": 2,
   "prConcurrentLimit": 4,
@@ -55,7 +52,7 @@
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": [
-      "before 6am on sunday"
+      "at any time"
     ],
     "automerge": true,
     "automergeType": "branch"

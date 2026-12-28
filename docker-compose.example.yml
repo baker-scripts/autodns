@@ -1,6 +1,6 @@
 services:
   autodns:
-    image: ghcr.io/baker-scripts/autodns:develop@sha256:12d7017be0e93b66cd5e29e02e933e0a1f241cba70c26993cb21115eeaf63cbb
+    image: ghcr.io/baker-scripts/autodns:develop@sha256:d1a5af917c9679da05565a01284486e6d813fcecece65cedc4baa9d0e1103637
     ports:
       - "4295:4295"
     volumes:
